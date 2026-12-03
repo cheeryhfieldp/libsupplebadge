@@ -35,16 +35,35 @@ void square_value() {
     (void)square;
 }
 
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
 extern "C" int frost_summit();
-extern "C" void subtle_maple();
-extern "C" void ivory_spruce();
+extern "C" void frost_beacon();
+extern "C" void misty_canyon();
+extern "C" void amber_thicket();
+extern "C" void cobalt_grove();
 
 int main() {
     small_factorial();
     vector_max();
     digit_sum();
     square_value();
-    subtle_maple();
-    ivory_spruce();
+    merge_text();
+    half_value();
+    frost_beacon();
+    misty_canyon();
+    amber_thicket();
+    cobalt_grove();
     return frost_summit();
 }
