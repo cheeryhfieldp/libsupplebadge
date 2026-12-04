@@ -48,11 +48,22 @@ void half_value() {
     (void)half;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int frost_summit();
-extern "C" void frost_beacon();
-extern "C" void misty_canyon();
-extern "C" void amber_thicket();
-extern "C" void cobalt_grove();
+extern "C" void clever_harbor();
+extern "C" void gentle_kite();
 
 int main() {
     small_factorial();
@@ -61,9 +72,9 @@ int main() {
     square_value();
     merge_text();
     half_value();
-    frost_beacon();
-    misty_canyon();
-    amber_thicket();
-    cobalt_grove();
+    balanced_sum();
+    min_of_two();
+    clever_harbor();
+    gentle_kite();
     return frost_summit();
 }
